@@ -1,0 +1,9 @@
+[
+  {
+    "name": "example static server",
+    "command": "python3 -m http.server 8899",
+    "executable": "python3",
+    "args": ["-m", "http.server", "8899"],
+    "cwd": "."
+  }
+]

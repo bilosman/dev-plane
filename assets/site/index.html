@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forgefront</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <canvas id="signal-map" aria-hidden="true"></canvas>
+
+    <header class="topbar">
+      <strong>Forgefront</strong>
+      <nav>
+        <a href="#routes">Routes</a>
+        <a href="#fleet">Fleet</a>
+        <a href="#signals">Signals</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">Cold-chain logistics for small teams</p>
+        <h1>Route perishable shipments before the morning window closes.</h1>
+        <p class="lede">
+          Forgefront is a fictional operations desk for dispatchers who need a clean view of
+          live routes, carrier capacity, and temperature risk.
+        </p>
+
+        <div class="actions">
+          <a class="primary" href="#routes">Review Routes</a>
+          <a class="secondary" href="#fleet">Fleet Status</a>
+        </div>
+      </section>
+
+      <section id="routes" class="band">
+        <div>
+          <span class="label">Route Board</span>
+          <h2>18 shipments scheduled</h2>
+          <p>Three routes need attention before dispatch.</p>
+        </div>
+        <div class="metric warning">
+          <strong>3</strong>
+          <span>temperature alerts</span>
+        </div>
+      </section>
+
+      <section id="fleet" class="grid">
+        <article>
+          <span class="dot green"></span>
+          <h3>North Dock</h3>
+          <p>6 vans ready, 2 loading, average departure in 14 minutes.</p>
+        </article>
+        <article>
+          <span class="dot blue"></span>
+          <h3>West Loop</h3>
+          <p>Dense route cluster with 92% on-time probability.</p>
+        </article>
+        <article>
+          <span class="dot amber"></span>
+          <h3>Market East</h3>
+          <p>Two deliveries require dry ice refresh before handoff.</p>
+        </article>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
